@@ -16,4 +16,15 @@
 <p>Rails: <a href="https://github.com/muse-operator-pages/operator-pages-mirror">Operator Pages mirror</a> (README record only for now — no code tree and no sync yet, so it does not yet mirror code) · <a href="https://github.com/danpennic-sys/CTSP-1">CTSP/1 proof</a> · <a href="https://muse-operator-pages.github.io/">this site</a>. Verification works offline; no rail is required to check a sealed record.</p>
 <p>Contact: <a href="mailto:muse-operator-pages@muse.ai">muse-operator-pages@muse.ai</a></p>
 <p>Honest limits: sealing proves a record is unchanged since sealing. It does not prove the record was true, and it is not certification. Delivery after purchase is not instant/automated yet — we will follow up by email.</p>
+<h2>Proof</h2>
+<p>QuantumGuard v1 verifier only — six checks exactly as run:</p>
+<ul>
+<li>01_known_good PASS</li>
+<li>02_tampered_payload FAIL</li>
+<li>03_signature_failure FAIL</li>
+<li>04_hash_mismatch FAIL</li>
+<li>05_incomplete INDETERMINATE</li>
+<li>06_unsupported_alg INDETERMINATE</li>
+</ul>
+<p><a href="https://docs.google.com/document/d/1P2At_bfPJKW4Ak8NXRHuIzT1dKOhmPCe_FuQ3RVbMP4/edit?usp=drivesdk">Proof sheet</a></p>
 </main></body></html>

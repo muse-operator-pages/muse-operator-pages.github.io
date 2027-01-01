@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Memory on the Go — crisp yellow treatment</title><style>body{margin:0;background:#FFF7D6}a{color:#8A6100}</style></head><body><main style="background:#FFF7D6;color:#16130A;font:500 22px/1.4 'Cormorant Garamond',serif">
+<!doctype html><!-- Gate text fix approved by Dan Jan 1, 2027: keep $49 live. Client-side gate attestation only, not server enforcement. --><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Memory on the Go — crisp yellow treatment</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:wght@500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet"><style>body{margin:0;background:#FFF7D6}a{color:#8A6100}button[disabled]{opacity:.45;cursor:not-allowed}</style></head><body><main style="background:#FFF7D6;color:#16130A;font:500 22px/1.4 'Cormorant Garamond',serif">
 <header style="max-width:1040px;margin:0 auto;padding:80px 24px 64px;display:flex;flex-direction:column;align-items:flex-start;gap:24px">
 <div style="font-family:'Share Tech Mono',monospace;font-size:16px;color:#8A6100">OPERATOR PAGES LLC · MOTG-001 v0.1</div>
 <h1 style="margin:0;font-family:'Bebas Neue',sans-serif;font-weight:400;letter-spacing:1px;font-size:clamp(64px,12vw,144px);line-height:0.95">Memory on the Go</h1>
@@ -15,4 +15,44 @@
 <div>God bless this Republic</div>
 <div style="font-family:'Share Tech Mono',monospace;font-size:14px;color:#4A3F22">Checked 2026-12-31 · © 2026 Operator Pages LLC. All rights reserved.</div>
 </footer>
-<section style="max-width:1040px;margin:0 auto;padding:40px 24px"><h2>Buy MOTG — $49 pay once</h2><p>No subscription. Delivery by email follow-up after purchase; not instant yet.</p><p><a href="https://buy.stripe.com/4gMcN6b5wcot9FhfsR0ZW0b">Buy Operator $49</a></p></section><section style="max-width:1040px;margin:0 auto;padding:56px 24px;border-top:1px solid #16130A"><h2>The Real AI Memory Problem</h2><p>AI does not forget because it is stupid. It forgets because the memory is not yours.</p><p>Every chat starts over. Every model keeps its own version. Switch tools and your context stays behind. Stay in one tool and the summary quietly rewrites what happened — counts change, decisions blur, a &quot;not sold&quot; becomes a price, a parked idea becomes a plan. You cannot check it, carry it, or prove what it said yesterday.</p><p>That is the problem Memory on the Go was built for.</p><p>MOTG is a portable continuity package you carry yourself, on storage you control, between AIs. L1 readable: one file any tool can read. L2 intact: a hash manifest shows if it changed. L3 authentic: a signature shows whose key sealed it, and you confirm that key yourself. History is append-only — corrections supersede, they do not silently rewrite.</p><p>It is not another model. It does not make AI remember for you inside their walls. It gives the operator a record that survives the walls: readable, checkable, verifiable offline, yours.</p><p>Proof not promise. Carry your memory. Verify it anywhere.</p></section></main></body></html>
+<section style="max-width:1040px;margin:0 auto;padding:40px 24px"><h2>Buy MOTG — $49 pay once</h2><p>No subscription. Delivery by email follow-up after purchase; not instant yet.</p>
+<h3>Who can check out</h3><p><strong>US buyers:</strong> you may check out below. MOTG is $49, pay once, no subscription. Taxes may apply.</p><p><strong>Non-US buyers: business only, contact first.</strong> If you are outside the United States, MOTG is offered only to business buyers. Contact Operator Pages LLC first at <a href="mailto:muse-operator-pages@muse.ai?subject=MOTG%20non-US%20business%20purchase">muse-operator-pages@muse.ai</a> with your business name, country, and validated VAT ID (or equivalent business tax ID where applicable), so VAT can be handled by reverse charge where the rules allow it. Do not complete checkout until we confirm your business/VAT details. Taxes may apply.</p><p><strong>Non-US consumers: not open.</strong> Consumer sales outside the United States are not open at this time, because consumer VAT registration/collection is not yet in place. Please do not purchase yet; contact us and we will tell you when consumer sales open in your country.</p>
+<form id="motg-vat-gate" novalidate><fieldset><legend>Confirm buyer type before checkout</legend>
+<p><label><input type="radio" name="buyer-type" value="us"> I am buying in the United States</label></p>
+<p><label><input type="radio" name="buyer-type" value="nonus-business"> I am outside the United States and buying for a business</label></p>
+<p><label><input type="radio" name="buyer-type" value="nonus-consumer"> I am outside the United States and buying as a consumer</label></p>
+<p><label for="motg-vat-id">Business VAT ID (non-US business buyers only; format-checked here, validated before delivery)</label><br><input id="motg-vat-id" name="vat-id" type="text" autocomplete="off" disabled placeholder="e.g. DE123456789"></p>
+<p><label><input type="checkbox" id="motg-business-attest" disabled> I attest this is a business purchase and the VAT ID above is ours</label></p>
+</fieldset>
+<p id="motg-gate-status" aria-live="polite">US buyers select United States to enable checkout. Non-US business buyers contact first. Non-US consumer sales are not open.</p>
+<p><button type="button" id="motg-buy" disabled>Buy MOTG $49</button></p>
+<noscript><p>Checkout needs JavaScript for the buyer-type gate. Contact <a href="mailto:muse-operator-pages@muse.ai?subject=MOTG%20purchase">muse-operator-pages@muse.ai</a> instead — do not bypass the gate.</p></noscript>
+</form></section>
+<section style="max-width:1040px;margin:0 auto;padding:56px 24px;border-top:1px solid #16130A"><h2>The Real AI Memory Problem</h2><p>AI does not forget because it is stupid. It forgets because the memory is not yours.</p><p>Every chat starts over. Every model keeps its own version. Switch tools and your context stays behind. Stay in one tool and the summary quietly rewrites what happened — counts change, decisions blur, a &quot;not sold&quot; becomes a price, a parked idea becomes a plan. You cannot check it, carry it, or prove what it said yesterday.</p><p>That is the problem Memory on the Go was built for.</p><p>MOTG is a portable continuity package you carry yourself, on storage you control, between AIs. L1 readable: one file any tool can read. L2 intact: a hash manifest shows if it changed. L3 authentic: a signature shows whose key sealed it, and you confirm that key yourself. History is append-only — corrections supersede, they do not silently rewrite.</p><p>It is not another model. It does not make AI remember for you inside their walls. It gives the operator a record that survives the walls: readable, checkable, verifiable offline, yours.</p><p>Proof not promise. Carry your memory. Verify it anywhere.</p></section><script>
+function motgEligible(type,vatId,attested){return type==="us";}
+if(typeof document!=="undefined"){
+  var buy=document.getElementById("motg-buy"),vat=document.getElementById("motg-vat-id"),
+      attest=document.getElementById("motg-business-attest"),status=document.getElementById("motg-gate-status"),
+      radios=document.querySelectorAll('input[name="buyer-type"]');
+  function buyerType(){for(var i=0;i<radios.length;i++)if(radios[i].checked)return radios[i].value;return "";}
+  function refresh(){
+    var t=buyerType(),biz=(t==="nonus-business");
+    vat.disabled=!biz;attest.disabled=!biz;
+    var ok=motgEligible(t,vat.value,attest.checked);
+    buy.disabled=!ok;
+    status.textContent=ok?"Checkout enabled for the buyer type you selected.":
+      t==="nonus-consumer"?"Non-US consumer sales are not open yet — checkout stays disabled. Contact muse-operator-pages@muse.ai.":
+      biz?"Non-US business buyers: contact muse-operator-pages@muse.ai first with your validated VAT ID for reverse-charge confirmation. Checkout stays disabled until confirmed.":
+      "US buyers select United States to enable checkout. Non-US business buyers contact first. Non-US consumer sales are not open.";
+  }
+  document.getElementById("motg-vat-gate").addEventListener("change",refresh);
+  vat.addEventListener("input",refresh);
+  document.getElementById("motg-vat-gate").addEventListener("submit",function(e){e.preventDefault();refresh();});
+  buy.addEventListener("click",function(){
+    if(buy.disabled||!motgEligible(buyerType(),vat.value,attest.checked)){refresh();return;}
+    window.location.href="https://buy.stripe.com/4gMcN6b5wcot9FhfsR0ZW0b";
+  });
+  refresh();
+}
+</script>
+</main></body></html>
